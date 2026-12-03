@@ -1,7 +1,7 @@
 ## Jawad Arshad
 
-**AI Engineer — Generative AI & agentic systems**
-*LLM products across mobile, web and Firebase backend*
+**Full-Stack AI Engineer — Generative AI & agentic systems**
+*LLM products end to end: mobile, web, backend*
 Lahore, Pakistan
 
 I work in generative AI and agentic systems — building products with language models inside them, and the engineering constraints that keep agentic development safe. Before that, five years shipping mobile software to millions of users, which is the part that makes the AI work actually land.
