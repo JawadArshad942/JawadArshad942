@@ -1,15 +1,16 @@
 ## Jawad Arshad
 
-**AI Engineer — LLM-powered products · mobile, web, Firebase backend**
+**AI Engineer — Generative AI & agentic systems**
+*LLM products across mobile, web and Firebase backend*
 Lahore, Pakistan
 
-I build products with language models inside them. Before that, five years shipping mobile software to millions of users — which is the part that makes the AI work actually land.
+I work in generative AI and agentic systems — building products with language models inside them, and the engineering constraints that keep agentic development safe. Before that, five years shipping mobile software to millions of users, which is the part that makes the AI work actually land.
 
 Currently at **Innowi Inc**, where I built the complete mobile client for an LLM-backed analytics assistant: someone asks a plain-language question about their own business and gets a grounded answer back, with charts.
 
 ---
 
-### AI engineering
+### Generative AI & agentic systems
 
 **LLM product surfaces** — Streaming transport over Server-Sent Events, with a parser that survives frames split mid-JSON across network chunks. Charts rendered from model-generated specs, with data-integrity rules enforced in the renderer rather than trusted from the model. Explainability UI exposing which sources an answer drew on, over what period, and at what confidence.
 
