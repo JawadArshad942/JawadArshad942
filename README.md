@@ -1,6 +1,6 @@
 ## Jawad Arshad
 
-**AI Engineer — LLM-powered products across mobile, web and backend**
+**AI Engineer — LLM-powered products · mobile, web, Firebase backend**
 Lahore, Pakistan
 
 I build products with language models inside them. Before that, five years shipping mobile software to millions of users — which is the part that makes the AI work actually land.
@@ -28,7 +28,7 @@ Clean Architecture, BLoC and Cubit, offline-first persistence, dependency inject
 
 **Web** · Flutter Web · TypeScript · Firebase-backed applications
 
-**Backend & data** · REST API design and integration · Firebase (Firestore, Auth, Cloud Storage, Cloud Messaging, Remote Config) · WebSockets · SQLite and Drift · Hive
+**Backend & data** · Firestore collection design and data modelling · Firebase (Auth, Cloud Storage, Cloud Messaging, Remote Config) · REST API contract design and integration · WebSockets · SQLite and Drift · Hive
 
 **Delivery** · CI/CD through Codemagic · build flavours and signing · Play Console and App Store Connect · Shorebird OTA releases and rollbacks · integration testing · code review
 
